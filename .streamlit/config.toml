@@ -1,0 +1,10 @@
+# Streamlit theme for CineMatch (dark "cinema" look with a golden accent)
+[theme]
+base = "dark"
+primaryColor = "#F4B942"
+backgroundColor = "#0F1117"
+secondaryBackgroundColor = "#1B1E2B"
+textColor = "#F5F5F5"
+
+[browser]
+gatherUsageStats = false

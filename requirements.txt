@@ -1,0 +1,14 @@
+# ---------------------------------------------------------------
+# CineMatch - Python libraries needed for this project
+# Install them all with:   pip install -r requirements.txt
+# ---------------------------------------------------------------
+
+pandas          # tables of data (load CSVs, filter, group, merge)
+numpy           # fast maths on numbers and arrays
+matplotlib      # basic charts (bar, histogram, line)
+seaborn         # prettier statistical charts built on matplotlib
+scikit-learn    # machine learning: cosine similarity, train/test split, RMSE/MAE
+streamlit       # turns a Python script into an interactive web app
+plotly          # interactive charts (hover, zoom) for the Streamlit app
+jupyter         # runs the .ipynb notebook
+ipykernel       # lets VS Code run notebook cells with this project's Python
